@@ -1,1 +1,1 @@
-Data Science wikiに自分がまとめたnotebookを追加する方法について説明します．
+Data Science wikiに自分がまとめたnotebookを追加する方法について説明します．(現在，整備中です．しばらくお待ちください)
