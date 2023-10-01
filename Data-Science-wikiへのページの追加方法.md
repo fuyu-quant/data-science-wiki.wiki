@@ -21,10 +21,11 @@ git clone [リポジトリのURL]
 * 三つ目のセルにはGoogle colabのリンクを埋めてください．(こちらは無くても問題ないです．)
 
 # 4. プルリクエストの作成
-Jupyterノートブックの追加が完了したら，自分のリポジトリの「Pull request」タブをクリックし、「New pull request」ボタンをクリックし，プルリクエストを作成します．
-「base repository」をfuyu-quant/data-science-wiki、そしてブランチを「develop」に指定してください．
-「compare repository」をJupyterノートブックを追加したリポジトリ、そして「compare」を自分が変更を加えたブランチに設定します。
-簡単な説明を加えたら、「Create pull request」ボタンをクリックしてください．
+* Jupyterノートブックの追加が完了したら，自分のリポジトリの「Pull request」タブをクリックし「New pull request」ボタンをクリックしてプルリクエストを作成します．
+## プルリクエストは以下のように作成してください．
+* 「base repository」をfuyu-quant/data-science-wiki、そしてブランチを「develop」に指定
+* 「compare repository」をJupyterノートブックを追加したリポジトリ、そして「compare」を自分が変更を加えたブランチに設定
+* 簡単な説明を加えたら、「Create pull request」ボタンをクリック
 
 
 上記の手順でいただいたプルリクエストについてこちらで確認し，問題がなければ[Data Science wiki](https://www.data-science-wiki.net/)に反映しようと思います．
