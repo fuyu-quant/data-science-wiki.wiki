@@ -22,7 +22,7 @@ git clone [リポジトリのURL]
 
 # 4. プルリクエストの作成
 * Jupyterノートブックの追加が完了したら，自分のリポジトリの「Pull request」タブをクリックし「New pull request」ボタンをクリックしてプルリクエストを作成します．
-## プルリクエストは以下のように作成してください．
+## プルリクエストの作成方法
 * 「base repository」をfuyu-quant/data-science-wiki、そしてブランチを「develop」に指定
 * 「compare repository」をJupyterノートブックを追加したリポジトリ、そして「compare」を自分が変更を加えたブランチに設定
 * 簡単な説明を加えたら、「Create pull request」ボタンをクリック
