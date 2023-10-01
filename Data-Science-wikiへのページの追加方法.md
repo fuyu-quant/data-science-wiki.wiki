@@ -25,4 +25,4 @@ Jupyterノートブックの追加が完了したら，自分のリポジトリ�
 「compare repository」をJupyterノートブックを追加したリポジトリ、そして「compare」を自分が変更を加えたブランチに設定します。
 簡単な説明を加えたら、「Create pull request」ボタンをクリックしてください．
 
-上記の手順でいただいたプルリクエストについてこちらで確認し，問題がなければData Science wikiに反映しようと思います．
+上記の手順でいただいたプルリクエストについてこちらで確認し，問題がなければ[Data Science wiki](https://www.data-science-wiki.net/)に反映しようと思います．
